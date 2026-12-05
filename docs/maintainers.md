@@ -4,7 +4,6 @@ The Kube-rs maintainers are:
 
 * Eirik Albrigtsen <sszynrae@gmail.com> [@clux](https://github.com/clux)
 * Natalie Klestrup Röijezon <nat@nullable.se> [@nightkr](https://github.com/nightkr)
-* Kaz Yoshihara <kazk.dev@gmail.com> [@kazk](https://github.com/kazk)
 * Matei David <dev.matei@pm.me> [@mateiidavid](https://github.com/mateiidavid)
 * Danil Grigorev <daniil.grigorev.dev@gmail.com> [@Danil-Grigorev](https://github.com/danil-grigorev)
 * Doyul Kim <doxxx93@gmail.com> [@doxxx93](https://github.com/doxxx93)
@@ -14,6 +13,7 @@ The Kube-rs maintainers are:
 Former maintainers include:
 
 * Ryan Levick <ryan.levick@gmail.com> [@rylev](https://github.com/rylev)
+* Kaz Yoshihara <kazk.dev@gmail.com> [@kazk](https://github.com/kazk)
 
 <!--
 # Adding a new maintainer
