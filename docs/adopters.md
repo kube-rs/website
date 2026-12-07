@@ -27,6 +27,7 @@
 - [kty](https://kty.dev) - The terminal for Kubernetes
 - [CAAPF](https://github.com/rancher-sandbox/cluster-api-addon-provider-fleet) - Cluster API Fleet addon provider (Fleet GitOps integration with cluster management solution)
 - [crust-gather](https://github.com/crust-gather/crust-gather) - Collect your cluster state and serve it via a kubectl compatible API server
+- [unifi-operator](https://github.com/vcc-sh/unifi-operator) - manage UniFi Network configuration (networks, Wi-Fi, firewall) as custom resources
 
 ## Companies
 
